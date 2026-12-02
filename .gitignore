@@ -1,0 +1,6 @@
+*.exe
+*.blockmap
+*.msi
+*.zip
+.DS_Store
+Thumbs.db
