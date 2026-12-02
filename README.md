@@ -8,7 +8,7 @@
 
 > © 2026 **JMdev** (Jorge Meraz). Todos los derechos reservados.
 
-![Editor de video Corte](assets/editor.png)
+![Editor de video Corte](assets/editor.jpg)
 
 ## Descargar
 
@@ -26,9 +26,25 @@
 
 ## Capturas
 
-| Editor | Exportación |
-| --- | --- |
-| ![Editor](assets/editor.png) | ![Exportar](assets/exportar.png) |
+| Propiedades del clip | Línea de tiempo ampliada |
+| :---: | :---: |
+| ![Propiedades del clip](assets/propiedades-clip.jpg) | ![Línea de tiempo](assets/linea-de-tiempo.jpg) |
+
+| Biblioteca de texto | Tipografías de Google Fonts |
+| :---: | :---: |
+| ![Estilos de texto](assets/biblioteca-texto.jpg) | ![Tipografías](assets/biblioteca-fuentes.jpg) |
+
+| Figuras y formas | Plantillas listas para usar |
+| :---: | :---: |
+| ![Figuras](assets/biblioteca-figuras.jpg) | ![Plantillas](assets/biblioteca-plantillas.jpg) |
+
+| Imágenes de stock | Efectos y looks de color |
+| :---: | :---: |
+| ![Imágenes de stock](assets/biblioteca-imagenes.jpg) | ![Efectos](assets/biblioteca-efectos.jpg) |
+
+| Plantilla aplicada al proyecto | Exportación de video |
+| :---: | :---: |
+| ![Plantilla aplicada](assets/plantilla-aplicada.jpg) | ![Exportar](assets/exportar.jpg) |
 
 ## Características
 
