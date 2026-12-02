@@ -58,7 +58,7 @@
 
 ## Código fuente y versión web
 
-El proyecto principal vive en **[JorgeMeraz107/corte](https://github.com/JorgeMeraz107/corte)** e incluye la interfaz web lista para desplegar en Vercel.
+El código fuente de Corte es **privado** y pertenece a **JMdev** (Jorge Meraz). Desde ese repositorio privado se publica la versión web en Vercel.
 
 ## Privacidad
 
