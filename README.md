@@ -12,7 +12,7 @@
 ## Descargar e instalar
 
 1. Entra en la página de **[descargas](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)**.
-2. Descarga **`Corte-Setup-1.2.3.exe`** (Windows 10 u 11, 64 bits).
+2. Descarga **`Corte-Setup-1.2.4.exe`** (Windows 10 u 11, 64 bits).
 3. Ejecuta el instalador y sigue el asistente. Se instala sobre la versión anterior y conserva tus proyectos.
 4. Abre **Corte** desde el menú Inicio o desde el acceso directo del escritorio.
 
@@ -23,7 +23,7 @@ Corte requiere Windows 10 u 11 de 64 bits. El instalador ocupa **118 MB**, se in
 Puedes comprobar la integridad del archivo con este hash SHA-256:
 
 ```text
-68D1CE3B283098760A698ECA8B19BBA0B00ADEAD6F4814BFE41F14CAFCA269E5
+771A22B290C5D596BA65D19E0969752CC2929F50F0ACC06BF1A805B159744E8B
 ```
 
 > El instalador todavía no está firmado digitalmente. La primera vez, Windows SmartScreen puede mostrar un aviso: selecciona **Más información → Ejecutar de todos modos**. Descarga Corte únicamente desde este repositorio.
@@ -66,7 +66,7 @@ Puedes comprobar la integridad del archivo con este hash SHA-256:
 - **Subtítulos automáticos**: genera subtítulos en tu equipo, sin subir el audio a servidores.
 - **Exportación rápida**: guarda en MP4 (H.264/AAC) o WebM (VP9/VP8 + Opus), incluso en proyectos largos.
 - **Ventana maximizada**: abre maximizada y recuerda su tamaño cuando la restauras.
-- **Actualizaciones**: busca nuevas versiones desde **Ayuda → Buscar actualizaciones…**.
+- **Actualizaciones verificadas**: busca nuevas versiones desde **Ayuda → Buscar actualizaciones…**; Corte comprueba la autenticidad antes de instalar.
 - **Menú completo**: accede a Archivo, Editar, Ver, Ventana y Ayuda con atajos de teclado.
 
 ## Privacidad
