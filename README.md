@@ -1,59 +1,52 @@
-# Corte - Descargas oficiales para Windows
+# Corte — Editor de video para Windows
 
-[![Descargar Corte](https://img.shields.io/badge/Descargar-Corte%20Setup%201.2.3-ff5a3c?style=for-the-badge&logo=windows)](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=for-the-badge&logo=windows11)](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)
+[![Descargar para Windows](https://img.shields.io/badge/Descargar-Windows%2010%2F11%20x64-ff5a3c?style=for-the-badge&logo=windows)](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)
 [![Licencia](https://img.shields.io/badge/Licencia-Propietaria%20JMdev-black?style=for-the-badge)](LICENSE)
 
-**Corte** es un editor de video de escritorio para Windows con timeline multipista, efectos, texto, plantillas, imÃ¡genes de stock y exportaciÃ³n local. Sin cuentas, sin telemetrÃ­a y sin subir tus archivos a la nube.
+**Corte** es un editor de video para Windows con línea de tiempo multipista, efectos, texto, plantillas e imágenes de stock. Todo funciona en tu equipo: sin cuentas, sin telemetría y sin subir tus archivos a la nube.
 
-> Â© 2026 **JMdev** (Jorge Meraz). Todos los derechos reservados.
+> © 2026 **JMdev** (Jorge Meraz). Todos los derechos reservados.
 
 ![Editor de video Corte](assets/editor.jpg)
 
-## Descargar
+## Descargar e instalar
 
-1. Entra a **[Releases](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)**.
-2. Descarga **`Corte-Setup-1.2.3.exe`** (Windows 10/11, 64 bits).
-3. Ejecuta el instalador y sigue el asistente. Se instala encima de la versiÃ³n anterior y **conserva tus proyectos**.
-4. Abre **Corte** desde el menÃº Inicio o el acceso directo del escritorio.
+1. Entra en la página de **[descargas](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)**.
+2. Descarga **`Corte-Setup-1.2.3.exe`** (Windows 10 u 11, 64 bits).
+3. Ejecuta el instalador y sigue el asistente. Se instala sobre la versión anterior y conserva tus proyectos.
+4. Abre **Corte** desde el menú Inicio o desde el acceso directo del escritorio.
 
-- TamaÃ±o: **118 MB**
-- InstalaciÃ³n por usuario (no requiere permisos de administrador)
-- Incluye desinstalador y accesos directos
-- **SHA-256:** `68D1CE3B283098760A698ECA8B19BBA0B00ADEAD6F4814BFE41F14CAFCA269E5`
+Corte requiere Windows 10 u 11 de 64 bits. El instalador ocupa **118 MB**, se instala por usuario (no necesita permisos de administrador) e incluye desinstalador y accesos directos.
 
-> El instalador aÃºn no estÃ¡ firmado con un certificado de cÃ³digo. Windows SmartScreen puede mostrar un aviso la primera vez: pulsa **MÃ¡s informaciÃ³n â†’ Ejecutar de todos modos**. Solo descarga desde este repositorio oficial.
+### Verificación del instalador
 
-## Â¿Por quÃ© una release tiene 3 o 5 archivos?
+Puedes comprobar la integridad del archivo con este hash SHA-256:
 
-No son instaladores adicionales ni cambios extra. Desde que Corte incluye actualizaciones, cada release puede mostrar:
+```text
+68D1CE3B283098760A698ECA8B19BBA0B00ADEAD6F4814BFE41F14CAFCA269E5
+```
 
-- **`Corte-Setup-1.2.3.exe`**: el instalador real.
-- **`Corte-Setup-1.2.3.exe.blockmap`**: mapa de bloques que permite descargar solo las partes que cambiaron.
-- **`latest.yml`**: metadatos que usa la app para comprobar la versiÃ³n y el SHA-512 del instalador.
-- **`Source code (zip)` y `Source code (tar.gz)`**: GitHub los genera automÃ¡ticamente; no se suben a mano.
-
-En versiones anteriores a que Corte incluyera actualizaciones solo aparecÃ­a el instalador y los dos archivos de cÃ³digo fuente que genera GitHub.
+> El instalador todavía no está firmado digitalmente. La primera vez, Windows SmartScreen puede mostrar un aviso: selecciona **Más información → Ejecutar de todos modos**. Descarga Corte únicamente desde este repositorio.
 
 ## Capturas
 
-| Propiedades del clip | LÃ­nea de tiempo ampliada |
+| Propiedades del clip | Línea de tiempo ampliada |
 | :---: | :---: |
-| ![Propiedades del clip](assets/propiedades-clip.jpg) | ![LÃ­nea de tiempo](assets/linea-de-tiempo.jpg) |
+| ![Propiedades del clip](assets/propiedades-clip.jpg) | ![Línea de tiempo](assets/linea-de-tiempo.jpg) |
 
-| Biblioteca de texto | TipografÃ­as de Google Fonts |
+| Biblioteca de texto | Tipografías |
 | :---: | :---: |
-| ![Estilos de texto](assets/biblioteca-texto.jpg) | ![TipografÃ­as](assets/biblioteca-fuentes.jpg) |
+| ![Estilos de texto](assets/biblioteca-texto.jpg) | ![Tipografías](assets/biblioteca-fuentes.jpg) |
 
 | Figuras y formas | Plantillas listas para usar |
 | :---: | :---: |
 | ![Figuras](assets/biblioteca-figuras.jpg) | ![Plantillas](assets/biblioteca-plantillas.jpg) |
 
-| ImÃ¡genes de stock | Efectos y looks de color |
+| Imágenes de stock | Efectos y estilos de color |
 | :---: | :---: |
-| ![ImÃ¡genes de stock](assets/biblioteca-imagenes.jpg) | ![Efectos](assets/biblioteca-efectos.jpg) |
+| ![Imágenes de stock](assets/biblioteca-imagenes.jpg) | ![Efectos](assets/biblioteca-efectos.jpg) |
 
-| Plantilla aplicada al proyecto | ExportaciÃ³n de video |
+| Plantilla aplicada | Exportación de video |
 | :---: | :---: |
 | ![Plantilla aplicada](assets/plantilla-aplicada.jpg) | ![Exportar](assets/exportar.jpg) |
 
@@ -61,35 +54,34 @@ En versiones anteriores a que Corte incluyera actualizaciones solo aparecÃ­a e
 
 ![Biblioteca de proyectos](assets/proyectos.jpg)
 
-## CaracterÃ­sticas
+## Funciones
 
-- **Biblioteca de proyectos**: crea, abre y elimina proyectos; cada uno se guarda automÃ¡ticamente.
-- **MenÃº de escritorio** con Archivo, Editar, Ver, Ventana y Ayuda, con atajos y acciones reales.
-- La ventana abre **maximizada** y recuerda su tamaÃ±o cuando la restauras.
-- Guardado automÃ¡tico al cerrar la ventana.
-- Timeline multipista: cortar, duplicar, arrastrar, recortar y ajuste magnÃ©tico.
-- Vista previa 1920 Ã— 1080 con reproducciÃ³n en tiempo real.
-- Texto, fuentes, figuras, plantillas y biblioteca de imÃ¡genes de stock.
-- Efectos y presets visuales por clip, con historial de deshacer/rehacer.
-- Audio con control de volumen y silencio.
-- **SubtÃ­tulos automÃ¡ticos locales** con whisper.cpp, sin subir el audio a servidores.
-- **ExportaciÃ³n acelerada** a **MP4 (H.264/AAC)** o **WebM (VP9/VP8 + Opus)** con WebCodecs y Mediabunny.
-- En la app de escritorio, el video se escribe directamente en el archivo que eliges, sin mantenerlo entero en memoria.
-- **Actualizaciones** desde **Ayuda â†’ Buscar actualizacionesâ€¦** en la app instalada.
-
-## CÃ³digo fuente y versiÃ³n web
-
-El cÃ³digo fuente de Corte es **privado** y pertenece a **JMdev** (Jorge Meraz). Desde ese repositorio privado se publica la versiÃ³n web en Vercel.
+- **Proyectos organizados**: crea, abre y elimina proyectos; el trabajo se guarda automáticamente.
+- **Edición multipista**: corta, duplica, arrastra y recorta clips en una línea de tiempo con ajuste magnético.
+- **Vista previa en alta definición**: revisa el resultado a 1920 × 1080 con reproducción en tiempo real.
+- **Texto y diseño**: añade texto, elige tipografías, usa figuras y aplica plantillas listas para usar.
+- **Imágenes de stock**: busca y añade imágenes sin salir de la aplicación.
+- **Efectos y estilos**: aplica efectos y estilos de color a cada clip, con deshacer y rehacer.
+- **Audio**: ajusta el volumen y silencia clips de audio.
+- **Subtítulos automáticos**: genera subtítulos en tu equipo, sin subir el audio a servidores.
+- **Exportación rápida**: guarda en MP4 (H.264/AAC) o WebM (VP9/VP8 + Opus), incluso en proyectos largos.
+- **Ventana maximizada**: abre maximizada y recuerda su tamaño cuando la restauras.
+- **Actualizaciones**: busca nuevas versiones desde **Ayuda → Buscar actualizaciones…**.
+- **Menú completo**: accede a Archivo, Editar, Ver, Ventana y Ayuda con atajos de teclado.
 
 ## Privacidad
 
-Los proyectos, medios y miniaturas se guardan localmente en tu equipo (IndexedDB). Puedes gestionar todos tus proyectos desde el botÃ³n **Proyectos**. Las bÃºsquedas de imÃ¡genes consultan catÃ¡logos pÃºblicos (Wikimedia Commons, Openverse, NASA y Lorem Picsum) y las tipografÃ­as se cargan desde Google Fonts. Los subtÃ­tulos automÃ¡ticos descargan whisper.cpp y el modelo la primera vez que se usan; despuÃ©s funcionan sin conexiÃ³n. En 1.2.3 la app no busca actualizaciones automÃ¡ticamente: solo consulta GitHub cuando usas **Ayuda â†’ Buscar actualizacionesâ€¦**.
+Tus proyectos, medios y miniaturas se guardan localmente en tu equipo y puedes gestionarlos desde el botón **Proyectos**. Las búsquedas de imágenes consultan catálogos públicos y las tipografías se cargan desde Google Fonts. La primera vez que generas subtítulos automáticos se descarga el modelo de reconocimiento de voz; después puedes usarlos sin conexión. Corte solo comprueba si hay actualizaciones cuando pulsas **Ayuda → Buscar actualizaciones…** y no recopila telemetría.
+
+## Soporte
+
+¿Tienes un problema o una sugerencia? Abre un [issue](https://github.com/JorgeMeraz107/corte-downloads/issues).
 
 ## Autor
 
-**JMdev - Jorge Meraz**
+**JMdev — Jorge Meraz**  
 [GitHub](https://github.com/JorgeMeraz107)
 
 ## Licencia
 
-Software propietario. Se permite el uso personal del instalador oficial. Quedan prohibidas la redistribuciÃ³n, modificaciÃ³n y explotaciÃ³n comercial sin autorizaciÃ³n escrita de JMdev. Consulta el archivo [LICENSE](LICENSE).
+Software propietario. Se permite el uso personal del instalador oficial. Quedan prohibidas la redistribución, la modificación y la explotación comercial sin autorización escrita de JMdev. Consulta el archivo [LICENSE](LICENSE).
