@@ -26,6 +26,14 @@ Puedes comprobar la integridad del archivo con este hash SHA-256:
 771A22B290C5D596BA65D19E0969752CC2929F50F0ACC06BF1A805B159744E8B
 ```
 
+En PowerShell puedes comprobarlo con:
+
+```powershell
+Get-FileHash .\Corte-Setup-1.2.4.exe -Algorithm SHA256
+```
+
+El resultado debe coincidir con el hash anterior.
+
 > El instalador todavía no está firmado digitalmente. La primera vez, Windows SmartScreen puede mostrar un aviso: selecciona **Más información → Ejecutar de todos modos**. Descarga Corte únicamente desde este repositorio.
 
 ## Capturas
