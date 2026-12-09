@@ -38,6 +38,14 @@ El resultado debe coincidir con el hash anterior.
 
 ## Capturas
 
+| Subtítulos automáticos | Transiciones |
+| :---: | :---: |
+| ![Subtítulos automáticos](assets/subtitulos.jpg) | ![Transiciones](assets/transiciones.jpg) |
+
+| Keyframes | Fundidos de audio |
+| :---: | :---: |
+| ![Keyframes](assets/keyframes.jpg) | ![Fundidos de audio](assets/fundidos-audio.jpg) |
+
 | Propiedades del clip | Línea de tiempo ampliada |
 | :---: | :---: |
 | ![Propiedades del clip](assets/propiedades-clip.jpg) | ![Línea de tiempo](assets/linea-de-tiempo.jpg) |
@@ -69,9 +77,9 @@ El resultado debe coincidir con el hash anterior.
 - **Vista previa en alta definición**: revisa el resultado a 1920 × 1080 con reproducción en tiempo real.
 - **Texto y diseño**: añade texto, elige tipografías, usa figuras y aplica plantillas listas para usar.
 - **Imágenes de stock**: busca y añade imágenes sin salir de la aplicación.
-- **Efectos y estilos**: aplica efectos y estilos de color a cada clip, con deshacer y rehacer.
-- **Audio**: ajusta el volumen y silencia clips de audio.
-- **Subtítulos automáticos**: genera subtítulos en tu equipo, sin subir el audio a servidores.
+- **Efectos y estilos**: aplica efectos, transiciones y keyframes, además de ajustes de color por clip, con deshacer y rehacer.
+- **Audio**: ajusta el volumen, silencia y aplica fundidos de entrada y salida.
+- **Subtítulos automáticos**: genera subtítulos en tu equipo, sin subir el audio a servidores, y edítalos como cualquier texto.
 - **Exportación rápida**: guarda en MP4 (H.264/AAC) o WebM (VP9/VP8 + Opus), incluso en proyectos largos.
 - **Ventana maximizada**: abre maximizada y recuerda su tamaño cuando la restauras.
 - **Actualizaciones verificadas**: busca nuevas versiones desde **Ayuda → Buscar actualizaciones…**; Corte comprueba la autenticidad antes de instalar.
