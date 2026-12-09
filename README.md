@@ -1,6 +1,6 @@
 # Corte — Editor de video para Windows
 
-[![Descargar para Windows](https://img.shields.io/badge/Descargar-Windows%2010%2F11%20x64-ff5a3c?style=for-the-badge&logo=windows)](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)
+[![Descargar para Windows](https://img.shields.io/badge/Descargar-Windows%2010%2F11%20x64-ff5a3c?style=for-the-badge&logo=windows)](https://github.com/JorgeMeraz107/corte-downloads/releases/latest/download/Corte-Setup-1.2.4.exe)
 [![Licencia](https://img.shields.io/badge/Licencia-Propietaria%20JMdev-black?style=for-the-badge)](LICENSE)
 
 **Corte** es un editor de video para Windows con línea de tiempo multipista, efectos, texto, plantillas e imágenes de stock. Todo funciona en tu equipo: sin cuentas, sin telemetría y sin subir tus archivos a la nube.
@@ -11,12 +11,13 @@
 
 ## Descargar e instalar
 
-1. Entra en la página de **[descargas](https://github.com/JorgeMeraz107/corte-downloads/releases/latest)**.
-2. Descarga **`Corte-Setup-1.2.4.exe`** (Windows 10 u 11, 64 bits).
-3. Ejecuta el instalador y sigue el asistente. Se instala sobre la versión anterior y conserva tus proyectos.
-4. Abre **Corte** desde el menú Inicio o desde el acceso directo del escritorio.
+1. Pulsa **[Descargar Corte 1.2.4](https://github.com/JorgeMeraz107/corte-downloads/releases/latest/download/Corte-Setup-1.2.4.exe)**. Se descarga directamente **`Corte-Setup-1.2.4.exe`** (Windows 10 u 11, 64 bits).
+2. Ejecuta el instalador y sigue el asistente. Se instala sobre la versión anterior y conserva tus proyectos.
+3. Abre **Corte** desde el menú Inicio o desde el acceso directo del escritorio.
 
 Corte requiere Windows 10 u 11 de 64 bits. El instalador ocupa **118 MB**, se instala por usuario (no necesita permisos de administrador) e incluye desinstalador y accesos directos.
+
+> En la página de la release verás otros archivos (`latest.yml`, `.blockmap`, `update-manifest.json` y su firma). Son metadatos técnicos para que la app se actualice sola: **no necesitas descargarlos**.
 
 ### Verificación del instalador
 
